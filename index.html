@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Интерактивная новелла</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app" class="container">
+    <header class="header"><h1>Интерактивная новелла</h1></header>
+    <main id="scene" class="scene">
+      <img id="scene-img" src="assets/default.jpg" alt="scene" class="scene-img" />
+      <p id="scene-text" class="scene-text"></p>
+      <div id="choices" class="choices"></div>
+    </main>
+    <footer class="footer"><button id="reset" class="btn">Начать заново</button></footer>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
