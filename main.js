@@ -6,7 +6,7 @@
   let userId = null;
   let currentSceneId = null;
   // Replace with your Render API domain hosting the progress API
-  const API_BASE = 'https://YOUR_RENDER_API_DOMAIN';
+  const API_BASE = 'https://interactive-novel-api.onrender.com';
 
   async function loadStory() {
     const res = await fetch(STORY_URL);
